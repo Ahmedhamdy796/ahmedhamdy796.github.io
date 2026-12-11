@@ -1,4 +1,4 @@
-# Khadija Ahuseynzada — Portfolio
+# Khadija Huseynzada — Portfolio
 
 A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. It includes a home page, an about page, and a projects page, with shared navigation and a GitHub footer link.
 
@@ -12,10 +12,10 @@ A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScrip
 ├── css/
 │   └── style.css
 ├── images/
-│   ├── hour-of-code.svg
-│   ├── logic-gates.svg
-│   ├── profile-placeholder.svg
-│   └── robotics.svg
+│   ├── hour-of-code.jpg.jpeg
+│   ├── logic-gates.jpg.jpeg
+│   ├── profile.jpg.jpeg
+│   └── robotics.jpg.jpeg
 └── js/
     └── main.js
 ```
@@ -26,4 +26,4 @@ Open `index.html` in a browser, or serve the project directory with any static f
 
 ## Personalize
 
-Replace the sample introduction and placeholder content in the HTML pages with your own details. Swap the SVG illustrations in `images/` for your own photos and project images when ready.
+Replace the sample introduction and placeholder content in the HTML pages with your own details. The `images/` folder contains the profile and project photos used throughout the site.

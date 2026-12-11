@@ -33,6 +33,7 @@ body {
 img {
   display: block;
   max-width: 100%;
+  object-fit: cover;
 }
 
 a {
@@ -341,6 +342,34 @@ h2 {
 .page-lede {
   max-width: 560px;
   margin-bottom: 0;
+}
+
+.about-page-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  column-gap: clamp(40px, 7vw, 88px);
+  align-items: center;
+}
+
+.about-page-hero > .eyebrow,
+.about-page-hero > h1,
+.about-page-hero > .page-lede {
+  grid-column: 1;
+}
+
+.about-hero-photo {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 0.82;
+  overflow: hidden;
+  background: var(--mint);
+}
+
+.about-hero-photo img {
+  width: 100%;
+  height: 100%;
 }
 
 .about-sections {
@@ -666,6 +695,17 @@ h2 {
   .page-hero {
     padding-top: 76px;
     padding-bottom: 50px;
+  }
+
+  .about-page-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-photo {
+    grid-column: 1;
+    grid-row: auto;
+    width: min(100%, 360px);
+    margin-top: 35px;
   }
 
   .about-sections {
