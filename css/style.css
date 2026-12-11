@@ -223,21 +223,6 @@ h2 {
   text-decoration-color: currentColor;
 }
 
-.hero-note {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  margin-top: 54px;
-  color: #78817e;
-  font-size: 0.78rem;
-}
-
-.note-line {
-  width: 29px;
-  height: 1px;
-  background: #a9b5ad;
-}
-
 .hero-visual {
   position: relative;
   width: min(100%, 430px);
@@ -257,68 +242,12 @@ h2 {
   object-fit: cover;
 }
 
-.floating-tag {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 15px;
-  background: var(--white);
-  box-shadow: 0 8px 30px rgb(32 43 43 / 10%);
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-
-.tag-top {
-  top: 20%;
-  left: -54px;
-  transform: rotate(-4deg);
-}
-
-.tag-top span,
-.tag-bottom span {
-  color: var(--accent);
-}
-
-.tag-bottom {
-  right: -27px;
-  bottom: 15%;
-  transform: rotate(3deg);
-}
-
 .decorative-star {
   position: absolute;
   top: 0;
   right: -34px;
   color: var(--accent);
   font-size: 2.8rem;
-}
-
-.home-intro {
-  padding-block: 94px 100px;
-  background: #f0f3ed;
-}
-
-.intro-inner {
-  max-width: 760px;
-  text-align: center;
-}
-
-.intro-inner .eyebrow {
-  justify-content: center;
-}
-
-.intro-inner h2 {
-  margin-bottom: 19px;
-  font-size: clamp(2.2rem, 4vw, 3.3rem);
-  letter-spacing: -0.065em;
-  line-height: 1.2;
-}
-
-.intro-copy {
-  max-width: 620px;
-  margin: 0 auto 23px;
-  color: var(--muted);
 }
 
 .page-hero {
@@ -382,6 +311,40 @@ h2 {
   gap: 18px;
 }
 
+.about-grid.about-details-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.activities-section {
+  margin-top: 68px;
+}
+
+.activities-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.activities-grid .about-card {
+  grid-column: span 2;
+}
+
+.activities-grid .about-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.activities-grid .about-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.activities-heading {
+  margin-bottom: 24px;
+}
+
+.activities-heading h2 {
+  margin-bottom: 0;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  letter-spacing: -0.06em;
+}
+
 .about-card {
   min-height: 360px;
   padding: 29px 28px;
@@ -414,14 +377,6 @@ h2 {
   font-size: 1.3rem;
 }
 
-.about-qualifications .about-icon {
-  background: #f7e6dc;
-}
-
-.about-activities .about-icon {
-  background: #ece7f4;
-}
-
 .about-card h2 {
   margin-bottom: 11px;
   font-size: 1.3rem;
@@ -435,29 +390,14 @@ h2 {
   line-height: 1.75;
 }
 
-.about-card .placeholder-note {
-  margin-top: 17px;
-  padding-top: 13px;
-  border-top: 1px solid var(--line);
-  color: #89928e;
-  font-size: 0.78rem;
-}
-
-.closing-note {
-  padding-block: 32px;
-  background: #f0f3ed;
-}
-
-.closing-inner {
-  gap: 20px;
-}
-
-.closing-inner p {
+.detail-list {
+  display: grid;
+  gap: 9px;
   margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.18rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  list-style: none;
 }
 
 .projects-hero {
@@ -528,20 +468,6 @@ h2 {
   font-size: 0.95rem;
 }
 
-.project-tag {
-  display: inline-block;
-  padding: 5px 11px;
-  border: 1px solid #dfe4dc;
-  border-radius: 20px;
-  color: #61716a;
-  font-size: 0.73rem;
-  font-weight: 600;
-}
-
-.projects-closing {
-  margin-top: -1px;
-}
-
 .site-footer {
   padding-block: 24px;
   background: var(--ink);
@@ -552,11 +478,6 @@ h2 {
   margin: 0;
   color: #c4cfca;
   font-size: 0.78rem;
-}
-
-.footer-inner p span:first-child {
-  padding-inline: 5px;
-  color: #e59a7d;
 }
 
 .github-link {
@@ -671,25 +592,9 @@ h2 {
     font-size: clamp(3.15rem, 12vw, 4.6rem);
   }
 
-  .hero-note {
-    margin-top: 34px;
-  }
-
   .hero-visual {
     width: min(82%, 390px);
     justify-self: center;
-  }
-
-  .tag-top {
-    left: -35px;
-  }
-
-  .tag-bottom {
-    right: -20px;
-  }
-
-  .home-intro {
-    padding-block: 70px;
   }
 
   .page-hero {
@@ -714,6 +619,29 @@ h2 {
 
   .about-grid {
     grid-template-columns: 1fr;
+  }
+
+  .activities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .activities-grid .about-card:nth-child(4),
+  .activities-grid .about-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .activities-grid .about-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 9px);
+    justify-self: center;
+  }
+
+  .about-grid.about-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activities-section {
+    margin-top: 48px;
   }
 
   .about-card {
@@ -756,10 +684,13 @@ h2 {
     font-size: clamp(2.85rem, 13vw, 3.7rem);
   }
 
-  .closing-inner {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activities-grid .about-card:last-child {
+    grid-column: auto;
+    width: auto;
   }
 
   .footer-inner {
