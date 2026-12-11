@@ -544,6 +544,289 @@ h2 {
   line-height: 1.85;
 }
 
+.memory-resume {
+  padding-bottom: 24px;
+}
+
+.memory-hero {
+  padding-top: 104px;
+  padding-bottom: 52px;
+  text-align: center;
+}
+
+.memory-hero .eyebrow {
+  justify-content: center;
+}
+
+.memory-hero h1 {
+  max-width: 900px;
+  margin-inline: auto;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+}
+
+.memory-hero .page-lede {
+  margin: 0 auto;
+}
+
+.memory-game {
+  padding-bottom: 110px;
+}
+
+.memory-toolbar,
+.memory-stats,
+.memory-controls {
+  display: flex;
+  align-items: center;
+}
+
+.memory-toolbar {
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.memory-stats {
+  gap: 14px;
+}
+
+.memory-stat {
+  display: grid;
+  min-width: 148px;
+  gap: 2px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.memory-stat span {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.memory-stat strong {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.memory-controls {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button-secondary {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.button-secondary:hover {
+  background: var(--blush);
+}
+
+.button:disabled,
+.button:disabled:hover {
+  transform: none;
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+.memory-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(270px, 0.85fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.memory-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  perspective: 1200px;
+}
+
+.memory-card {
+  width: 100%;
+  aspect-ratio: 1.2;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.memory-card:disabled {
+  cursor: default;
+}
+
+.memory-card-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 520ms cubic-bezier(0.2, 0.72, 0.24, 1);
+}
+
+.memory-card.is-flipped .memory-card-inner,
+.memory-card.is-matched .memory-card-inner {
+  transform: rotateY(180deg);
+}
+
+.memory-card-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  overflow: hidden;
+  padding: 12px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  backface-visibility: hidden;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.memory-card-back {
+  background:
+    radial-gradient(circle at 20% 20%, rgb(255 255 255 / 62%) 0 2px, transparent 3px),
+    var(--blush);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.memory-card:hover .memory-card-back {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+}
+
+.memory-card-front {
+  transform: rotateY(180deg);
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.memory-card.is-matched .memory-card-front {
+  border-color: var(--accent);
+  background: var(--blush);
+}
+
+.memory-card:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.discovered-panel {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+}
+
+.discovered-panel .eyebrow {
+  margin-bottom: 8px;
+}
+
+.discovered-panel h2 {
+  margin-bottom: 18px;
+  font-size: clamp(1.8rem, 2.8vw, 2.25rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.discovered-empty {
+  margin-bottom: 0;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--blush);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.discovered-facts {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.discovered-facts li {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  animation: fact-appear 300ms ease both;
+}
+
+.discovered-facts li[hidden] {
+  display: none;
+}
+
+.discovered-facts h3 {
+  margin: 0 0 6px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.discovered-facts p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+
+.memory-complete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 22px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-card);
+  background: var(--blush);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+  font-weight: 600;
+  text-align: center;
+  animation: fact-appear 400ms ease both;
+}
+
+.memory-complete[hidden] {
+  display: none;
+}
+
+.memory-complete span:first-child,
+.memory-complete span:last-child {
+  color: var(--accent);
+}
+
+@keyframes fact-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .site-footer {
   padding-block: 30px;
   background: var(--ink);
@@ -766,6 +1049,23 @@ h2 {
   .projects-list {
     padding-bottom: 88px;
   }
+
+  .memory-hero {
+    padding-top: 90px;
+    padding-bottom: 40px;
+  }
+
+  .memory-game {
+    padding-bottom: 88px;
+  }
+
+  .memory-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .discovered-panel {
+    padding: 24px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -808,6 +1108,65 @@ h2 {
   .activities-grid .about-card:last-child {
     grid-column: auto;
     width: auto;
+  }
+
+  .memory-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .memory-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .memory-stat {
+    min-width: 0;
+    padding: 12px 14px;
+  }
+
+  .memory-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .memory-controls .button {
+    min-height: 48px;
+    padding-inline: 12px;
+    font-size: 0.78rem;
+  }
+
+  .memory-board {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .memory-card,
+  .memory-card-face {
+    border-radius: 14px;
+  }
+
+  .memory-card-face {
+    padding: 8px;
+  }
+
+  .memory-card-front {
+    font-size: 0.8rem;
+  }
+
+  .discovered-panel {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  .memory-complete {
+    gap: 8px;
+    padding: 18px 12px;
+    border-radius: 18px;
+    font-size: 1.1rem;
   }
 
   .footer-inner {

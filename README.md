@@ -1,6 +1,6 @@
 # Khadija Huseynzada — Portfolio
 
-A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. It includes a home page, an about page, and a projects page, with shared navigation and a GitHub footer link.
+A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. It includes home, about, and projects pages plus an interactive memory-card resume game, with shared navigation and a GitHub footer link.
 
 ## Project structure
 
@@ -9,6 +9,7 @@ A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScrip
 ├── about.html
 ├── index.html
 ├── projects.html
+├── resume.html
 ├── css/
 │   └── style.css
 ├── images/
@@ -23,6 +24,8 @@ A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScrip
 ## Run locally
 
 Open `index.html` in a browser, or serve the project directory with any static file server. No build step or dependencies are required.
+
+The `resume.html` page is a flip-and-match resume game with six matching pairs, discovered facts, a move counter, and a completion reward.
 
 ## Personalize
 

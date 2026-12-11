@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Match the cards to discover Khadija Huseynzada's education, skills, achievements, languages, and interests.">
+    <title>Match & Discover Khadija's Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Khadija Huseynzada home">KH<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="resume.html" aria-current="page">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="memory-resume">
+      <section class="page-hero memory-hero container">
+        <p class="eyebrow"><span class="eyebrow-number">03</span> Resume</p>
+        <h1>Match & Discover<br><span class="text-accent">Khadija's Resume</span></h1>
+        <p class="page-lede">Flip two cards and find a matching pair to uncover a resume fact.</p>
+      </section>
+
+      <section class="memory-game container" aria-label="Resume matching game">
+        <div class="memory-toolbar">
+          <div class="memory-stats" aria-live="polite">
+            <div class="memory-stat">
+              <span>Matches Found</span>
+              <strong id="match-count">0 / 6</strong>
+            </div>
+            <div class="memory-stat">
+              <span>Moves</span>
+              <strong id="move-count">0</strong>
+            </div>
+          </div>
+          <div class="memory-controls">
+            <button class="button button-secondary" id="restart-game" type="button">Restart Game</button>
+            <button class="button button-primary" id="reveal-facts" type="button">Reveal All Facts</button>
+          </div>
+        </div>
+
+        <div class="memory-layout">
+          <div class="memory-board" id="memory-board" role="group" aria-label="12 resume memory cards">
+            <button class="memory-card" type="button" data-pair="ada" data-label="ADA University" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">ADA University</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="math" data-label="Math Olympiad" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Math Olympiad</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="tedx" data-label="TEDx" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">TEDx</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="tech" data-label="Tech Stack" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Tech Stack</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="languages" data-label="Languages" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Languages</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="projects" data-label="Projects & Hobbies" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Projects & Hobbies</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="ada" data-label="ADA University" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">ADA University</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="math" data-label="Math Olympiad" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Math Olympiad</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="tedx" data-label="TEDx" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">TEDx</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="tech" data-label="Tech Stack" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Tech Stack</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="languages" data-label="Languages" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Languages</span></span>
+            </button>
+            <button class="memory-card" type="button" data-pair="projects" data-label="Projects & Hobbies" aria-label="Face-down card">
+              <span class="memory-card-inner"><span class="memory-card-face memory-card-back" aria-hidden="true">✦</span><span class="memory-card-face memory-card-front" aria-hidden="true">Projects & Hobbies</span></span>
+            </button>
+          </div>
+
+          <aside class="discovered-panel" aria-labelledby="discovered-title">
+            <p class="eyebrow">Resume facts</p>
+            <h2 id="discovered-title">Discovered Facts</h2>
+            <p class="discovered-empty" id="discovered-empty">Match a pair to reveal a fact.</p>
+            <ul class="discovered-facts" id="discovered-facts">
+              <li data-fact-entry="ada" hidden><h3>ADA University</h3><p>First-year Information Technology student learning through hands-on practice.</p></li>
+              <li data-fact-entry="math" hidden><h3>Math Olympiad</h3><p>1st Place Winner at <em>Giochi Matematici del Mediterraneo 2025</em>.</p></li>
+              <li data-fact-entry="tedx" hidden><h3>TEDx</h3><p>Volunteered as a TEDx Translator.</p></li>
+              <li data-fact-entry="tech" hidden><h3>Tech Stack</h3><p>HTML, CSS, Python, basic JavaScript, Git & GitHub, MS Office.</p></li>
+              <li data-fact-entry="languages" hidden><h3>Languages</h3><p>Azerbaijani (Native), English (Fluent), Italian (Beginner).</p></li>
+              <li data-fact-entry="projects" hidden><h3>Projects & Hobbies</h3><p>Logic Gates, Hour of AI (Microsoft MakeCode), Robotics, plus sudoku, puzzles, detective books, and anime.</p></li>
+            </ul>
+          </aside>
+        </div>
+
+        <p class="memory-complete" id="memory-complete" role="status" aria-live="polite" hidden>
+          <span aria-hidden="true">✧</span>
+          <span>All 6 Facts Unlocked — Portfolio Complete!</span>
+          <span aria-hidden="true">✧</span>
+        </p>
+        <p class="sr-only" id="memory-announcement" aria-live="polite" aria-atomic="true"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span class="footer-year"></span> Khadija Huseynzada</p>
+        <a class="github-link" href="https://github.com/khadijaahuseynzada/khadijaahuseynzada.github.io" target="_blank" rel="noopener noreferrer" aria-label="Visit the portfolio on GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.61 1.22 3.25.93.1-.72.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.29-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.67.11 2.96.72.78 1.16 1.78 1.16 3 0 4.3-2.61 5.25-5.1 5.53.4.35.76 1.03.76 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
